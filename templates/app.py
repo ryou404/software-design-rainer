@@ -16,7 +16,7 @@ def show_user_profile(username):
     return 'String => {}'.format(username)
 
 @app.route('/user/int/<int:id>', methods=['GET'])
-def show_user_id(id):
+def show_user_id(id): 
     print('type(id) =>', type(id))
     return 'Int => {}'.format(id)
 
